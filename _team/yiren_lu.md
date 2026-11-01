@@ -17,6 +17,9 @@ Yiren Lu is a Ph.D. student at the Computer and Data Sciences Department, Case W
 
 ## Experience
 - Research Scientist Intern
+  - Uber AV Labs, Sunnyvale, CA
+  - May 2026 - Aug. 2026
+- Research Scientist Intern
   - Bosch Research North America, Sunnyvale, CA
   - May 2025 - Dec. 2025
 - Applied Scientist Intern
