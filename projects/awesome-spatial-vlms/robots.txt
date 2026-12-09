@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://dishengll.github.io/Awesome-Spatial-VLMs/sitemap.xml
