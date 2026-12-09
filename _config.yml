@@ -43,7 +43,6 @@ exclude:
   - node_modules
   - projects/**/*.md
   - projects/**/*.markdown
-  - projects/awesome-spatial-vlms/index.md
   - vendor/bundle/
   - vendor/cache/
   - vendor/gems/

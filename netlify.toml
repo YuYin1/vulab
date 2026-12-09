@@ -6,3 +6,11 @@
   JEKYLL_ENV = "production"
   NODE_VERSION = "20"
   RUBY_VERSION = "3.2.2"
+
+# Awesome Spatial VLMs is maintained in github.com/vulab-AI/Awesome-Spatial-VLMs
+# and published by GitHub Pages. Proxy this path to it so the two never drift.
+[[redirects]]
+  from = "/projects/awesome-spatial-vlms/*"
+  to = "https://vulab-ai.github.io/Awesome-Spatial-VLMs/:splat"
+  status = 200
+  force = true
